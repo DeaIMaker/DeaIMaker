@@ -8,6 +8,8 @@ Read this if you don’t want to get blocked by me
 - I’m kind of nervous when speaking , sery abt that
 - If you ever did a bad thing or getting annoying I can block freely and remove you on my friend list
 - I would be so happy if someone in the same fandom like me ^-^
+- Some of the images I use is NOT mine, credit to the wonderful artists !!
+- Please don’t interrupt my conversation with my friends if you are a stranger
 
 by pals thats all
 
