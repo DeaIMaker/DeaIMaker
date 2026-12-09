@@ -11,7 +11,7 @@ Read this if you don’t want to get blocked by me
 - Some of the images I use is NOT mine, credit to the wonderful artists !!
 - Please don’t interrupt my conversation with my friends if you are a stranger
 
-by pals thats all
+bye pals thats all
 
 <img width="240" height="128" alt="IMG_7665" src="https://github.com/user-attachments/assets/237cc964-a7c0-40ea-bb7c-8272c8d9b38d" />
 
